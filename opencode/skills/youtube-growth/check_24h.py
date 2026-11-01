@@ -236,7 +236,9 @@ def main():
         cols = [c['name'] for c in resp['columnHeaders']]
         for r in resp.get('rows', []):
             d = dict(zip(cols, r))
-            retention[d['video.id']] = d
+            vid = d.get('video.id') or d.get('video')
+            if vid:
+                retention[vid] = d
     except Exception as e:
         print(f'[Check] Analytics indisponível (lag/erro): {str(e)[:120]}')
 

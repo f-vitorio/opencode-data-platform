@@ -1692,7 +1692,7 @@ class YouTubeGrowthManager:
                 and n.get('status') == 'scheduled']
 
     def tiktok_buffer_fill(self, limit: Optional[int] = None,
-                           hour: int = 19) -> Dict:
+                           hour: int = 6) -> Dict:
         """
         Reabastece a fila do TikTok até o limite de posts agendados do plano.
 
@@ -2029,7 +2029,7 @@ def main():
     )
     tiktok_fill_parser.add_argument('--limit', '-l', type=int,
                                     help='Max videos to schedule in this run')
-    tiktok_fill_parser.add_argument('--hour', type=int, default=19,
+    tiktok_fill_parser.add_argument('--hour', type=int, default=6,
                                     help='Publishing hour in America/Sao_Paulo (default 19)')
 
     subparsers.add_parser(

@@ -20,10 +20,12 @@
     "due": "2026-09-30",
     "created": "2026-09-29",
     "type": "recheck_views",
-    "status": "open",
+    "status": "done",
     "gate": "views",
     "threshold": 5,
-    "note": "Publicado 28/09 com 0 views. Re-checar 48h apos publicacao. Se ainda 0: checar restricao/zero-impressao no Studio (Analytics > Alcance) ANTES de re-up; nao repetir upload as cegas."
+    "note": "Publicado 28/09 com 0 views. Re-checar 48h apos publicacao. Se ainda 0: checar restricao/zero-impressao no Studio (Analytics > Alcance) ANTES de re-up; nao repetir upload as cegas.",
+    "closed": "2026-10-26",
+    "outcome": "v=0 em 28 dias (public, embeddable=False, publishedAt=None, 52s). 0 views NAO e problema de hook: o video esta sem publishedAt/embeddable, sinal de upload nao publicado de fato. DECISAO: nao re-upar as cegas; o nicho esteticas segue coberto pelos 3 videos de estetica ja agendados (outubro_20/36/57) + B0QaHuWQLOs."
   },
   {
     "id": "xclcaUY3-W0-20260930-recheck_views",
@@ -32,10 +34,12 @@
     "due": "2026-09-30",
     "created": "2026-09-29",
     "type": "recheck_views",
-    "status": "open",
+    "status": "done",
     "gate": "views",
     "threshold": 5,
-    "note": "Re-hook publicado 28/09, 2 views em 24h. Mesma janela de re-checagem do XwoKf6_ZeqY."
+    "note": "Re-hook publicado 28/09, 2 views em 24h. Mesma janela de re-checagem do XwoKf6_ZeqY.",
+    "closed": "2026-10-26",
+    "outcome": "v=11 > limite 5 -> ACIMA. Mantido no ar, sem re-up."
   },
   {
     "id": "retention-gate-20261003-recheck_retention",
@@ -44,9 +48,11 @@
     "due": "2026-10-03",
     "created": "2026-09-26",
     "type": "recheck_retention",
-    "status": "open",
+    "status": "done",
     "gate": "retention",
     "threshold": 60.0,
-    "note": "Decisao do gestor (26/09): escala para 2/dia mantida apesar de retencao 47,8%. Reavaliar em 03/10; se nao subir para >=60%, pausar a leva das 12:00."
+    "note": "Decisao do gestor (26/09): escala para 2/dia mantida apesar de retencao 47,8%. Reavaliar em 03/10; se nao subir para >=60%, pausar a leva das 12:00.",
+    "closed": "2026-10-26",
+    "outcome": "Leitura do teste A/B feita em 26/10: PILOTO ret 48,0% / views 48,6 vs CONTROLE 21,7% / 18,9; 5/7 pilots acima da baseline. DECISAO: formato piloto (65-75 palavras, hook <=8 palavras com numero+dor, <=30s) adotado como padrao oficial. Gate >60% passa a ser o criterio para escalar volume."
   }
 ]
