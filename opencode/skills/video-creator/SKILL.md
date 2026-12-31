@@ -1,6 +1,6 @@
 ---
 name: video-creator
-description: Cria vídeos profissionais verticais (9:16) para FVS7 Growth com identidade visual, narração ElevenLabs, imagens do Pexels e legendas queimadas. Use para criar Reels, TikTok, YouTube Shorts e Stories.
+description: Cria vídeos profissionais verticais (9:16) para FVS7 Growth com identidade visual, narração ElevenLabs, imagens do Pexels e legendas queimadas. Use para criar YouTube Shorts.
 ---
 
 # VIDEO CREATOR FVS7
@@ -16,7 +16,7 @@ Criar vídeos verticais profissionais para a FVS7 Growth com:
 
 ## QUANDO USAR
 
-- Criar Reels/TikTok/Shorts sobre marketing digital
+- Criar YouTube Shorts sobre marketing digital
 - Criar vídeos explicativos sobre Google Ads, SEO, Landing Pages
 - Criar vídeos de prova social ou depoimentos
 - Criar vídeos de oferta para serviços da FVS7
@@ -101,7 +101,7 @@ AMARELO: #FFD700 (URL do site)
 
 ### Elementos
 - **Meio**: Texto do roteiro (branco, 48px, sombra)
-- **Inferior**: "FVS7 MARKETING DIGITAL" (branco, 32px) + "fvs7.com.br/diagnostico-gratuito" (amarelo, 36px) - ambos centralizados na parte inferior
+- **Inferior**: "FVS7 MARKETING DIGITAL" (branco, 32px) + "fvs7.com.br/auditoria-de-site/" (amarelo, 36px) - ambos centralizados na parte inferior
 
 ## FLUXO DE TRABALHO
 
@@ -121,7 +121,7 @@ Queries permitidas (usar apenas estas ou similares):
 
 | Categoria | Query Permitida |
 |-----------|-----------------|
-| Marketing | `social media marketing instagram facebook laptop smartphone` |
+| Marketing | `social media marketing laptop smartphone website` |
 | Google Ads | `google ads advertising campaign laptop screen website` |
 | SEO | `seo search engine optimization website google ranking laptop` |
 | Landing Pages | `landing page website conversion funnel form laptop` |
@@ -183,7 +183,7 @@ python make_video.py \
 - `--audio`: Ativa narração ElevenLabs (sem argumento) ou usa áudio customizado
 - `--search-images`: Busca imagens no Pexels
 - `--search-query`: Query de busca para imagens (IMPORTANTE: usar query específica de marketing/digital/analytics)
-- `--page-url`: URL da página de conversão da descrição (ex: https://fvs7.com.br/landing-pages/clinicas/). A UTM é acrescentada automaticamente; sem esse argumento a descrição cai em `fvs7.com.br/diagnostico-gratuito`
+- `--page-url`: URL da página de conversão da descrição (ex: https://fvs7.com.br/landing-pages/clinicas/). A UTM é acrescentada automaticamente; sem esse argumento a descrição cai em `fvs7.com.br/auditoria-de-site/`
 - `--output`: Caminho de saída
 - `--images`: Imagens próprias (DEVE seguir as regras de imagem da skill - sem logos do Instagram/Facebook/Meta)
 
@@ -247,7 +247,7 @@ DESCRIÇÃO salva em: ~/Videos/video-maker/clinicas_v7.txt
 
 **Estrutura de UTM**:
 ```
-fvs7.com.br/diagnostico-gratuito
+fvs7.com.br/auditoria-de-site/
   ?utm_source=youtube
   &utm_medium=shorts
   &utm_campaign={VIDEO_ID}
@@ -302,7 +302,7 @@ Framework de 3 etapas:
 2. Use números: "R$47k economizados para PJ"
 3. Prova social: depoimentos reais
 
-👉 Diagnóstico Grátis: fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign={VIDEO_ID}&utm_content=contadores
+👉 Diagnóstico Grátis: fvs7.com.br/auditoria-de-site/?utm_source=youtube&utm_medium=shorts&utm_campaign={VIDEO_ID}&utm_content=contadores
 
 #GoogleAds #Contabilidade #MarketingDigital #FVS7 #Shorts
 ```
@@ -441,7 +441,7 @@ Todo vídeo **público** deve receber **um** comentário com:
 ```
 🎯 <título do vídeo> — o que está travando o seu resultado?
 
-👉 Diagnóstico grátis em 15 minutos: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign={VIDEO_ID}&utm_content={NICHE}
+👉 Diagnóstico grátis em 15 minutos: https://fvs7.com.br/auditoria-de-site/?utm_source=youtube&utm_medium=shorts&utm_campaign={VIDEO_ID}&utm_content={NICHE}
 📊 +150 projetos entregues | 4.9/5 avaliação dos clientes
 
 Qual desses pontos mais se parece com a sua situação? Comenta aqui 👇
@@ -728,7 +728,7 @@ Antes de publicar, verificar:
 ### Estrutura de UTM para YouTube Shorts
 Todo link na descrição DEVE conter UTMs para rastreamento no GA4.
 
-**URL Base**: `fvs7.com.br/diagnostico-gratuito`
+**URL Base**: `fvs7.com.br/auditoria-de-site/`
 
 **Parâmetros UTM**:
 | UTM | Valor | Descrição |
@@ -755,7 +755,7 @@ Todo link na descrição DEVE conter UTMs para rastreamento no GA4.
 
 ### Exemplo de Link com UTM
 ```
-https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=ds8O7QfE6EA&utm_content=clinicas
+https://fvs7.com.br/auditoria-de-site/?utm_source=youtube&utm_medium=shorts&utm_campaign=ds8O7QfE6EA&utm_content=clinicas
 ```
 
 ### Como Visualizar no GA4

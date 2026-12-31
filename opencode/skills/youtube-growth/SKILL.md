@@ -131,7 +131,7 @@ A FVS7 Growth é especializada em transformar tráfego pago em leads e clientes 
 
 🔥 Seu anúncio pode gerar o clique. Sua página precisa gerar o resultado.
 
-👉 Diagnóstico grátis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=VIDEO_ID&utm_content=niche
+👉 Diagnóstico grátis: https://fvs7.com.br/auditoria-de-site/?utm_source=youtube&utm_medium=shorts&utm_campaign=VIDEO_ID&utm_content=niche
 
 📞 Fale conosco: https://fvs7.com.br/atendimento/
 

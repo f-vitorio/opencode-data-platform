@@ -768,7 +768,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=KULpdQ9m6xE",
     "comment_id": "UgwiERdZ0ef88R0KR_N4AaABAg",
-    "commented_at": "2026-10-26T18:05:59"
+    "commented_at": "2026-10-26T18:05:59",
+    "duration": 40.325333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6ae72b6ef0984eef33635f29",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1793534827/tiktok-shorts/outubro_11_google_ads_reduzir_cpc.mp4",
+      "caption_chars": 460,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_11_google_ads_reduzir_cpc",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-11T06:00:00-03:00",
+      "buffer_due_at": "2026-11-11T09:00:00.000Z",
+      "updated_at": "2026-11-01T09:07:11"
+    }
   },
   "outubro_12_fisioterapia_agenda": {
     "video_id": "1AOpexUqNs0",
@@ -785,14 +797,17 @@
     "youtube_url": "https://www.youtube.com/watch?v=1AOpexUqNs0",
     "duration": 43.733333,
     "tiktok": {
-      "status": "prepared",
+      "status": "scheduled",
       "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1793047477/tiktok-shorts/outubro_12_fisioterapia_agenda.mp4",
       "caption_chars": 424,
       "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_12_fisioterapia_agenda",
       "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
-      "updated_at": "2026-10-26T18:17:05",
+      "updated_at": "2026-11-03T09:07:16",
       "cancelled_post_id": "6adfbbb82e4832a623d5ce32",
-      "cancelled_scheduled_at": "2026-11-05T19:00:00-03:00"
+      "cancelled_scheduled_at": "2026-11-05T19:00:00-03:00",
+      "buffer_post_id": "6ae9ce7447205d2c3998f19d",
+      "scheduled_at": "2026-11-12T06:00:00-03:00",
+      "buffer_due_at": "2026-11-12T09:00:00.000Z"
     },
     "comment_id": "UgztHwmpiaN0NZUUCZJ4AaABAg",
     "commented_at": "2026-10-26T18:06:00"
@@ -811,7 +826,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=UnCQad3U0QI",
     "comment_id": "UgywuTmllIBcxtr1_6h4AaABAg",
-    "commented_at": "2026-10-26T18:06:01"
+    "commented_at": "2026-10-26T18:06:01",
+    "duration": 31.565333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6ae9ce7c3b7ecdee655e8b66",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1793707643/tiktok-shorts/outubro_13_lp_antes_depois.mp4",
+      "caption_chars": 412,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_13_lp_antes_depois",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-13T06:00:00-03:00",
+      "buffer_due_at": "2026-11-13T09:00:00.000Z",
+      "updated_at": "2026-11-03T09:07:25"
+    }
   },
   "outubro_14_psicologia_capta\u00e7\u00e3o": {
     "video_id": "DIVc777Wuhg",
@@ -842,7 +869,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=g-vckNe5r8o",
     "comment_id": "UgyGX1MERg568_LF10l4AaABAg",
-    "commented_at": "2026-10-26T18:06:03"
+    "commented_at": "2026-10-26T18:06:03",
+    "duration": 56.309333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6aec7171b7b088920577a961",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1793880431/tiktok-shorts/outubro_15_google_ads_5_dicas_roi.mp4",
+      "caption_chars": 451,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_15_google_ads_5_dicas_roi",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-14T06:00:00-03:00",
+      "buffer_due_at": "2026-11-14T09:00:00.000Z",
+      "updated_at": "2026-11-05T09:07:13"
+    }
   },
   "outubro_16_lp_formulario_converte": {
     "video_id": "o2kDyCQRJLU",
@@ -873,7 +912,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=yLyVwASnjqg",
     "comment_id": "Ugw1KKxN2NkLhFeDME94AaABAg",
-    "commented_at": "2026-10-26T18:06:12"
+    "commented_at": "2026-10-26T18:06:12",
+    "duration": 54.341333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6aec7178a622b08bbb85fa8d",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1793880438/tiktok-shorts/outubro_17_trafego_pago_guia.mp4",
+      "caption_chars": 417,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_17_trafego_pago_guia",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-15T06:00:00-03:00",
+      "buffer_due_at": "2026-11-15T09:00:00.000Z",
+      "updated_at": "2026-11-05T09:07:20"
+    }
   },
   "outubro_18_imobiliaria_venda_locacao": {
     "video_id": "Ha32HDYWhYw",
@@ -904,7 +955,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=sdHuAT7vDqc",
     "comment_id": "Ugwk5kEXgXDAcQcmiTx4AaABAg",
-    "commented_at": "2026-10-26T18:08:30"
+    "commented_at": "2026-10-26T18:08:30",
+    "duration": 43.997333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6aedc2f2730edf821ac92195",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1793966831/tiktok-shorts/outubro_19_google_ads_copy_cpc.mp4",
+      "caption_chars": 422,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_19_google_ads_copy_cpc",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-16T06:00:00-03:00",
+      "buffer_due_at": "2026-11-16T09:00:00.000Z",
+      "updated_at": "2026-11-06T09:07:14"
+    }
   },
   "outubro_20_estetica_agenda_lotada": {
     "video_id": "TI-iFAZVk_E",
@@ -935,7 +998,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=SNOZj1G6Lak",
     "comment_id": "UgyuO8xIusIbT-t22MN4AaABAg",
-    "commented_at": "2026-10-26T18:07:14"
+    "commented_at": "2026-10-26T18:07:14",
+    "duration": 35.837333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6aef14739214322f68ed54b1",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794053232/tiktok-shorts/outubro_21_lp_3_erros_orcamento.mp4",
+      "caption_chars": 437,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_21_lp_3_erros_orcamento",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-17T06:00:00-03:00",
+      "buffer_due_at": "2026-11-17T09:00:00.000Z",
+      "updated_at": "2026-11-07T09:07:15"
+    }
   },
   "outubro_22_negocios_locais_7_dias": {
     "video_id": "jgun_Cv8GFk",
@@ -966,7 +1041,19 @@
     "published_at": null,
     "privacy_status": "private",
     "comment_id": "UgzZ9iayFX9z07q9LXB4AaABAg",
-    "commented_at": "2026-10-26T18:07:15"
+    "commented_at": "2026-10-26T18:07:15",
+    "duration": 44.453333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af065f1004e4879a7b5fcb7",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794139631/tiktok-shorts/outubro_23_google_ads_segmentacao.mp4",
+      "caption_chars": 449,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_23_google_ads_segmentacao",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-18T06:00:00-03:00",
+      "buffer_due_at": "2026-11-18T09:00:00.000Z",
+      "updated_at": "2026-11-08T09:07:13"
+    }
   },
   "outubro_24_clinicas_conversao_5x": {
     "video_id": "L59Hk3s6EqY",
@@ -1012,7 +1099,19 @@
     "published_at": null,
     "privacy_status": "private",
     "comment_id": "UgwQ_rYi_Q3OfXIf5Yx4AaABAg",
-    "commented_at": "2026-10-26T18:07:16"
+    "commented_at": "2026-10-26T18:07:16",
+    "duration": 47.477333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af1b76f2c4acc7aad288f4b",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794226029/tiktok-shorts/outubro_26_google_ads_keyword_research.mp4",
+      "caption_chars": 427,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_26_google_ads_keyword_research",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-19T06:00:00-03:00",
+      "buffer_due_at": "2026-11-19T09:00:00.000Z",
+      "updated_at": "2026-11-09T09:07:12"
+    }
   },
   "outubro_27_contadores_3x_leads_pj": {
     "video_id": "2XpUDk3tgPA",
@@ -1028,7 +1127,19 @@
     "published_at": null,
     "privacy_status": "private",
     "comment_id": "UgxsqnAxHUKt3DhBRDh4AaABAg",
-    "commented_at": "2026-10-26T18:07:17"
+    "commented_at": "2026-10-26T18:07:17",
+    "duration": 38.237333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af308f28b228afcc9616025",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794312431/tiktok-shorts/outubro_27_contadores_3x_leads_pj.mp4",
+      "caption_chars": 392,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_27_contadores_3x_leads_pj",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-20T06:00:00-03:00",
+      "buffer_due_at": "2026-11-20T09:00:00.000Z",
+      "updated_at": "2026-11-10T09:07:15"
+    }
   },
   "outubro_28_lp_headline_converte": {
     "video_id": "Ec_OMWPC8bI",
@@ -1044,7 +1155,19 @@
     "published_at": null,
     "privacy_status": "private",
     "comment_id": "Ugx5UEo-ZjNN8SAqtxh4AaABAg",
-    "commented_at": "2026-10-26T18:07:19"
+    "commented_at": "2026-10-26T18:07:19",
+    "duration": 35.213333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af45a705bbfd45b33af8741",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794398830/tiktok-shorts/outubro_28_lp_headline_converte.mp4",
+      "caption_chars": 443,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_28_lp_headline_converte",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-21T06:00:00-03:00",
+      "buffer_due_at": "2026-11-21T09:00:00.000Z",
+      "updated_at": "2026-11-11T09:07:12"
+    }
   },
   "outubro_29_fisioterapia_pacientes_particulares": {
     "video_id": "08bT_cstHSI",
@@ -1060,7 +1183,19 @@
     "published_at": null,
     "privacy_status": "private",
     "comment_id": "Ugx46rp8nBFb3bF0SY54AaABAg",
-    "commented_at": "2026-10-26T18:07:20"
+    "commented_at": "2026-10-26T18:07:20",
+    "duration": 44.645333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af5abee4926d8280f0dede5",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794485227/tiktok-shorts/outubro_29_fisioterapia_pacientes_particulares.mp4",
+      "caption_chars": 463,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_29_fisioterapia_pacientes_particulares",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-22T06:00:00-03:00",
+      "buffer_due_at": "2026-11-22T09:00:00.000Z",
+      "updated_at": "2026-11-12T09:07:10"
+    }
   },
   "outubro_30_google_ads_vs_facebook": {
     "video_id": "UhEAIsiXEyc",
@@ -1076,7 +1211,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=UhEAIsiXEyc",
     "comment_id": "Ugx1k0gMrio_hQ2XPlV4AaABAg",
-    "commented_at": "2026-10-26T18:07:21"
+    "commented_at": "2026-10-26T18:07:21",
+    "duration": 42.245333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af84eefd8bd2962e42a202f",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794658028/tiktok-shorts/outubro_30_google_ads_vs_facebook.mp4",
+      "caption_chars": 424,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_30_google_ads_vs_facebook",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-23T06:00:00-03:00",
+      "buffer_due_at": "2026-11-23T09:00:00.000Z",
+      "updated_at": "2026-11-14T09:07:11"
+    }
   },
   "outubro_31_clinicas_depoimento_real": {
     "video_id": "l6aDZgqsmlU",
@@ -1092,7 +1239,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=l6aDZgqsmlU",
     "comment_id": "UgytSAris52TVx_BHaF4AaABAg",
-    "commented_at": "2026-10-26T18:07:22"
+    "commented_at": "2026-10-26T18:07:22",
+    "duration": 42.413333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6af84ef978196a0a97604d29",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794658040/tiktok-shorts/outubro_31_clinicas_depoimento_real.mp4",
+      "caption_chars": 406,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_31_clinicas_depoimento_real",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-24T06:00:00-03:00",
+      "buffer_due_at": "2026-11-24T09:00:00.000Z",
+      "updated_at": "2026-11-14T09:07:21"
+    }
   },
   "outubro_32_trafego_pago_funil_completo": {
     "video_id": "StigRgmGyO8",
@@ -1108,7 +1267,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=StigRgmGyO8",
     "comment_id": "UgznPPxQ-QsGMsm_Tv54AaABAg",
-    "commented_at": "2026-10-26T18:07:23"
+    "commented_at": "2026-10-26T18:07:23",
+    "duration": 38.453333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6afaf1efd2a6b9d4fcb4a714",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794830829/tiktok-shorts/outubro_32_trafego_pago_funil_completo.mp4",
+      "caption_chars": 425,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_32_trafego_pago_funil_completo",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-25T06:00:00-03:00",
+      "buffer_due_at": "2026-11-25T09:00:00.000Z",
+      "updated_at": "2026-11-16T09:07:12"
+    }
   },
   "outubro_33_google_ads_qualidade": {
     "video_id": "LwTUFYEL_pA",
@@ -1124,7 +1295,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=LwTUFYEL_pA",
     "comment_id": "UgwT2w7r9coXuH8nKY94AaABAg",
-    "commented_at": "2026-10-26T18:07:25"
+    "commented_at": "2026-10-26T18:07:25",
+    "duration": 32.429333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6afaf1fad2a6b9d4fcb4b203",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794830839/tiktok-shorts/outubro_33_google_ads_qualidade.mp4",
+      "caption_chars": 408,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_33_google_ads_qualidade",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-26T06:00:00-03:00",
+      "buffer_due_at": "2026-11-26T09:00:00.000Z",
+      "updated_at": "2026-11-16T09:07:23"
+    }
   },
   "outubro_34_imobiliaria_leads_compradores": {
     "video_id": "TpFNCZBx04Y",
@@ -1140,7 +1323,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=TpFNCZBx04Y",
     "comment_id": "Ugw3z1xk2mtRVfHL_F14AaABAg",
-    "commented_at": "2026-10-26T18:07:26"
+    "commented_at": "2026-10-26T18:07:26",
+    "duration": 41.429333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6afc4372cb8c2d1e7424fa16",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1794917232/tiktok-shorts/outubro_34_imobiliaria_leads_compradores.mp4",
+      "caption_chars": 398,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_34_imobiliaria_leads_compradores",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-27T06:00:00-03:00",
+      "buffer_due_at": "2026-11-27T09:00:00.000Z",
+      "updated_at": "2026-11-17T09:07:14"
+    }
   },
   "outubro_35_lp_velocidade_conversao": {
     "video_id": "Fq81qncfSSM",
@@ -1156,7 +1351,19 @@
     "published_at": null,
     "youtube_url": "https://www.youtube.com/watch?v=Fq81qncfSSM",
     "comment_id": "UgwdHKWG0pn6llSoXJh4AaABAg",
-    "commented_at": "2026-10-26T18:07:27"
+    "commented_at": "2026-10-26T18:07:27",
+    "duration": 38.669333,
+    "tiktok": {
+      "status": "scheduled",
+      "buffer_post_id": "6afd94f2f712d4c5a23cb974",
+      "video_url": "https://res.cloudinary.com/pdueozhk/video/upload/v1795003632/tiktok-shorts/outubro_35_lp_velocidade_conversao.mp4",
+      "caption_chars": 370,
+      "copy_url": "https://fvs7.com.br/diagnostico-gratuito?utm_source=tiktok&utm_medium=shorts&utm_campaign=tiktok&utm_content=outubro_35_lp_velocidade_conversao",
+      "bio_url": "https://fvs7.com.br/?utm_source=tiktok&utm_medium=organic&utm_campaign=bio",
+      "scheduled_at": "2026-11-28T06:00:00-03:00",
+      "buffer_due_at": "2026-11-28T09:00:00.000Z",
+      "updated_at": "2026-11-18T09:07:14"
+    }
   },
   "outubro_36_estetica_procedimentos": {
     "video_id": "E0vGMqpYlAs",
@@ -2142,5 +2349,579 @@
       "buffer_due_at": "2026-11-02T09:00:00.000Z",
       "updated_at": "2026-10-26T18:18:12"
     }
+  },
+  "criacao-sites-clientes": {
+    "video_id": "MuZOHXEvuR4",
+    "video_file": "/home/fvitorio/Videos/video-maker/criacao-sites-clientes.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/criacao-sites-clientes.txt",
+    "title": "Marketing Digital: Site que Gera Clientes em 7 Dias",
+    "description": "Marketing digital sem estrat\u00e9gia de convers\u00e3o: site bonito n\u00e3o paga conta.\n\nO problema n\u00e3o \u00e9 o design. \u00c9 a falta de estrat\u00e9gia por tr\u00e1s da p\u00e1gina.\n\n\u2705 Site com copy persuasiva focada em gerar contato\n\u2705 Velocidade e SEO desde o primeiro dia\n\u2705 Entrega em dias, n\u00e3o meses\n\nCria\u00e7\u00e3o de sites a partir de R$ 2.499.\n\n\ud83d\udc49 Diagn\u00f3stico gratuito da sua p\u00e1gina atual: https://fvs7.com.br/criacao-de-sites/?utm_source=youtube&utm_medium=shorts&utm_campaign=criacao-sites-clientes&utm_content=criacao_de_sites\n\n#MarketingDigital #Cria\u00e7\u00e3oDeSites #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=MuZOHXEvuR4&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=MuZOHXEvuR4",
+    "uploaded_at": "2026-11-12T13:48:01.266513",
+    "scheduled_at": "2026-11-14T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "criar-landing-page-lead": {
+    "video_id": "iHH_TcpACgQ",
+    "video_file": "/home/fvitorio/Videos/video-maker/criar-landing-page-lead.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/criar-landing-page-lead.txt",
+    "title": "Landing Page: 7 em 10 Cliques N\u00e3o Viram Lead",
+    "description": "Landing page profissional: an\u00fancio bom n\u00e3o salva p\u00e1gina fraca.\n\nP\u00e1gina lenta, copy confusa e formul\u00e1rio escondido afastam o cliente que estava pronto.\n\n\u2705 Um \u00fanico objetivo: o formul\u00e1rio preenchido\n\u2705 R\u00e1pida no celular (Core Web Vitals)\n\u2705 Pronta em 5 dias \u00fateis\n\n\ud83d\udc49 An\u00e1lise gratuita da sua landing page: https://fvs7.com.br/criar-landing-page/?utm_source=youtube&utm_medium=shorts&utm_campaign=criar-landing-page-lead&utm_content=landing_pages\n\n#LandingPage #CRO #MarketingDigital #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=iHH_TcpACgQ&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=iHH_TcpACgQ",
+    "uploaded_at": "2026-11-12T13:58:54.776798",
+    "scheduled_at": "2026-11-17T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "gestao-google-ads-leads": {
+    "video_id": "Mmbyx4JCpYw",
+    "video_file": "/home/fvitorio/Videos/video-maker/gestao-google-ads-leads.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/gestao-google-ads-leads.txt",
+    "title": "Google Ads: Gest\u00e3o que Transforma Cliques em Leads",
+    "description": "Google Ads gerenciado com foco em um \u00fanico objetivo: gerar leads.\n\n7 em cada 10 cliques n\u00e3o viram lead. O problema raramente \u00e9 a verba. \u00c9 a gest\u00e3o da conta.\n\n\u2705 Palavras-chave e segmenta\u00e7\u00e3o precisas\n\u2705 Landing page e rastreamento trabalhando juntos\n\u2705 Otimiza\u00e7\u00e3o com base em dados reais\n\n\ud83d\udc49 Diagn\u00f3stico gratuito da sua conta: https://fvs7.com.br/agencia-google-ads/?utm_source=youtube&utm_medium=shorts&utm_campaign=gestao-google-ads-leads&utm_content=marketing\n\n#GoogleAds #Tr\u00e1fegoPago #MarketingDigital #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=Mmbyx4JCpYw&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Mmbyx4JCpYw",
+    "uploaded_at": "2026-11-12T13:59:44.033775",
+    "scheduled_at": "2026-11-20T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "stack-de-conversao-sistema": {
+    "video_id": "FQo-MxDj8BM",
+    "video_file": "/home/fvitorio/Videos/video-maker/stack-de-conversao-sistema.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/stack-de-conversao-sistema.txt",
+    "title": "Convers\u00e3o: 3x Mais Leads com a Stack Completa",
+    "description": "Convers\u00e3o n\u00e3o depende s\u00f3 do an\u00fancio: o erro \u00e9 a p\u00e1gina onde o dinheiro cai.\n\nTr\u00e1fego, landing page e rastreamento precisam trabalhar juntos, como um sistema \u00fanico.\n\n\u2705 Cada clique medido\n\u2705 Cada lead rastreado at\u00e9 a venda\n\u2705 Sem achismo: decis\u00e3o por dados\n\nA Stack de Convers\u00e3o da FVS7 junta tudo isso em um \u00fanico plano de a\u00e7\u00e3o.\n\n\ud83d\udc49 Diagn\u00f3stico gratuito da sua stack: https://fvs7.com.br/stack-de-conversao/?utm_source=youtube&utm_medium=shorts&utm_campaign=stack-de-conversao-sistema&utm_content=tracking\n\n#CRO #Convers\u00e3o #MarketingDigital #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=FQo-MxDj8BM&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FQo-MxDj8BM",
+    "uploaded_at": "2026-11-12T14:00:34.412487",
+    "scheduled_at": "2026-11-23T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "diagnostico-gratuito-plano-24h": {
+    "video_id": "zO3GAIU2AM4",
+    "video_file": "/home/fvitorio/Videos/video-maker/diagnostico-gratuito-plano-24h.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/diagnostico-gratuito-plano-24h.txt",
+    "title": "Marketing Digital: Plano de A\u00e7\u00e3o Gr\u00e1tis em 24h",
+    "description": "Marketing digital sem plano \u00e9 o caminho mais caro: an\u00fancios h\u00e1 meses e nenhum lead.\n\nNa FVS7 voc\u00ea recebe um plano de a\u00e7\u00e3o gratuito em at\u00e9 24 horas, com prioridades claras.\n\n\u2705 An\u00e1lise do seu Google Ads, site e convers\u00e3o\n\u2705 O que corrigir primeiro para gerar leads\n\u2705 Sem compromisso, sem enrola\u00e7\u00e3o\n\n\ud83d\udc49 Pe\u00e7a o seu diagn\u00f3stico gratuito agora: https://fvs7.com.br/?utm_source=youtube&utm_medium=shorts&utm_campaign=diagnostico-gratuito-plano-24h&utm_content=marketing\n\n#MarketingDigital #Tr\u00e1fegoPago #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=zO3GAIU2AM4&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zO3GAIU2AM4",
+    "uploaded_at": "2026-11-12T14:01:22.340743",
+    "scheduled_at": "2026-11-26T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "trafego-pago-gestao-leads": {
+    "video_id": "72OyNMlk6wg",
+    "video_file": "/home/fvitorio/Videos/video-maker/trafego-pago-gestao-leads.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/trafego-pago-gestao-leads.txt",
+    "title": "Tr\u00e1fego Pago: Gest\u00e3o que Transforma Clique em Lead",
+    "description": "Tr\u00e1fego pago sem m\u00e9todo \u00e9 s\u00f3 desperd\u00edcio caro: verba alta e nenhum cliente.\n\nPalavras-chave gen\u00e9ricas, lance autom\u00e1tico e p\u00e1gina errada comem o or\u00e7amento todos os dias.\n\n\u2705 Segmenta\u00e7\u00e3o cir\u00fargica do p\u00fablico\n\u2705 Otimiza\u00e7\u00e3o semanal baseada em dados reais\n\u2705 Cada real investido vai para o clique que pode virar lead\n\n\ud83d\udc49 Diagn\u00f3stico gratuito da sua conta: https://fvs7.com.br/gestao-de-trafego-pago/?utm_source=youtube&utm_medium=shorts&utm_campaign=trafego-pago-gestao-leads&utm_content=marketing\n\n#Tr\u00e1fegoPago #GoogleAds #MarketingDigital #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=72OyNMlk6wg&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=72OyNMlk6wg",
+    "uploaded_at": "2026-11-12T16:38:24.062828",
+    "scheduled_at": "2026-12-01T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "marketing-juridico-pagina-premium": {
+    "video_id": "VO2-yNcRJtE",
+    "video_file": "/home/fvitorio/Videos/video-maker/marketing-juridico-pagina-premium.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/marketing-juridico-pagina-premium.txt",
+    "title": "Marketing Jur\u00eddico: P\u00e1gina que Converte Cliente Premium",
+    "description": "Marketing jur\u00eddico sem p\u00e1gina espec\u00edfica: 80% dos an\u00fancios de advogado sem retorno.\n\nAn\u00fancio jur\u00eddico disputa leil\u00e3o car\u00edssimo no Google. Cada clique desperdi\u00e7ado custa caro.\n\n\u2705 P\u00e1gina com \u00e1rea de atua\u00e7\u00e3o, prova social e formul\u00e1rio direto\n\u2705 Pronta em 5 dias \u00fateis\n\u2705 Pensada para converter o cliente premium desde a primeira visita\n\n\ud83d\udc49 An\u00e1lise gratuita da sua p\u00e1gina: https://fvs7.com.br/landing-pages/advogados/?utm_source=youtube&utm_medium=shorts&utm_campaign=marketing-juridico-pagina-premium&utm_content=advogados\n\n#MarketingJur\u00eddico #Advogados #LandingPage #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=VO2-yNcRJtE&utm_content=advogados",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=VO2-yNcRJtE",
+    "uploaded_at": "2026-11-12T16:39:12.294931",
+    "scheduled_at": "2026-12-04T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "google-ads-custo-clique": {
+    "video_id": "WOZfLzLLGNA",
+    "video_file": "/home/fvitorio/Videos/video-maker/google-ads-custo-clique.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/google-ads-custo-clique.txt",
+    "title": "Google Ads: Quanto Custa seu Clique por Segmento",
+    "description": "Google Ads: seu clique custa 3x o do concorrente?\n\nO pre\u00e7o do clique muda por segmento e pela sa\u00fade da sua conta no Google.\n\n\u2705 Sa\u00fade e direito pagam caro; conta bem cuidada paga menos\n\u2705 Quality Score, lista de negativas e estrutura de campanhas\n\u2705 Mesma verba, mais cliques e mais leads no fim do m\u00eas\n\nTabela completa de custo por clique por segmento: https://fvs7.com.br/blog/custo-por-clique-google-ads/?utm_source=youtube&utm_medium=shorts&utm_campaign=google-ads-custo-clique&utm_content=marketing\n\n#GoogleAds #CPC #MarketingDigital #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=WOZfLzLLGNA&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=WOZfLzLLGNA",
+    "uploaded_at": "2026-11-12T16:40:09.637515",
+    "scheduled_at": "2026-12-08T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "marketing-digital-diagnostico-15min": {
+    "video_id": "Veis5h62BQE",
+    "video_file": "/home/fvitorio/Videos/video-maker/marketing-digital-diagnostico-15min.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/marketing-digital-diagnostico-15min.txt",
+    "title": "Marketing Digital: 15 Minutos para Achar o Problema",
+    "description": "Marketing digital sem diagn\u00f3stico: voc\u00ea investe e n\u00e3o sabe onde o dinheiro trava.\n\nO diagn\u00f3stico da FVS7 \u00e9 gratuito e chega em at\u00e9 24 horas no seu WhatsApp.\n\n\u2705 An\u00e1lise de an\u00fancios, site e rastreamento\n\u2705 As 3 corre\u00e7\u00f5es que fazem diferen\u00e7a primeiro\n\u2705 Sem apresenta\u00e7\u00e3o de venda, sem enrola\u00e7\u00e3o\n\nVoc\u00ea decide o que fazer com o plano. Se quiser, n\u00f3s executamos.\n\n\ud83d\udc49 Pe\u00e7a o seu diagn\u00f3stico gratuito: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=Veis5h62BQE&utm_content=marketing/?utm_source=youtube&utm_medium=shorts&utm_campaign=marketing-digital-diagnostico-15min&utm_content=marketing\n\n#MarketingDigital #Diagn\u00f3sticoGr\u00e1tis #FVS7 #Shorts",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Veis5h62BQE",
+    "uploaded_at": "2026-11-12T16:41:27.261993",
+    "scheduled_at": "2026-12-11T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "landing-page-clinica-agenda": {
+    "video_id": "QFS2CbxQ2ms",
+    "video_file": "/home/fvitorio/Videos/video-maker/landing-page-clinica-agenda.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/landing-page-clinica-agenda.txt",
+    "title": "Landing Page Cl\u00ednica: 50 Agendamentos por M\u00eas",
+    "description": "Landing page cl\u00ednica decide o agendamento: pacientes agendam em 30 segundos ou desistem.\n\nLenta no celular, sem WhatsApp vis\u00edvel, sem prova social: perde paciente todos os dias sem perceber.\n\n\u2705 P\u00e1gina r\u00e1pida, agendamento em um clique\n\u2705 WhatsApp vis\u00edvel e depoimentos reais\n\u2705 Cl\u00ednicas que aplicam o sistema lotam a agenda em semanas\n\n\ud83d\udc49 An\u00e1lise gratuita da sua p\u00e1gina: https://fvs7.com.br/landing-pages/clinicas/?utm_source=youtube&utm_medium=shorts&utm_campaign=landing-page-clinica-agenda&utm_content=clinicas\n\n#LandingPage #Cl\u00ednica #Agendamento #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=QFS2CbxQ2ms&utm_content=clinicas",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=QFS2CbxQ2ms",
+    "uploaded_at": "2026-11-12T16:42:16.504536",
+    "scheduled_at": "2026-12-15T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "marketing-digital-custo-agencia": {
+    "video_id": "vDuar-8BP40",
+    "video_file": "/home/fvitorio/Videos/video-maker/marketing-digital-custo-agencia.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/marketing-digital-custo-agencia.txt",
+    "title": "Marketing Digital: Quanto Custa uma Ag\u00eancia de Verdade",
+    "description": "Marketing digital: ag\u00eancia barata custa mais caro no final do trimestre.\n\nR$ 1.500 por m\u00eas e nenhum lead? Pre\u00e7o baixo quase sempre significa muitos clientes por atendente, n\u00e3o profundidade no seu projeto.\n\n\u2705 Plano de a\u00e7\u00e3o claro\n\u2705 Resultado rastre\u00e1vel desde o primeiro m\u00eas\n\u2705 Voc\u00ea v\u00ea cada real investido e cada lead gerado\n\nArtigo completo com os pre\u00e7os e o que olhar: https://fvs7.com.br/blog/quanto-custa-agencia-de-marketing/?utm_source=youtube&utm_medium=shorts&utm_campaign=marketing-digital-custo-agencia&utm_content=marketing\n\n#MarketingDigital #Ag\u00eanciaDeMarketing #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=vDuar-8BP40&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vDuar-8BP40",
+    "uploaded_at": "2026-11-12T16:43:33.623594",
+    "scheduled_at": "2026-12-18T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "marketing-contabil-leads-pj": {
+    "video_id": "2C9E55zu7jc",
+    "video_file": "/home/fvitorio/Videos/video-maker/marketing-contabil-leads-pj.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/marketing-contabil-leads-pj.txt",
+    "title": "Marketing Cont\u00e1bil: 3x Mais Leads PJ",
+    "description": "Marketing cont\u00e1bil mal feito: 3 em cada 10 empresas procuram contador online e sua p\u00e1gina n\u00e3o aparece.\n\nAn\u00fancio para empres\u00e1rio pede oferta espec\u00edfica: diagn\u00f3stico tribut\u00e1rio, valor claro e prova social.\n\n\u2705 P\u00e1gina que fala a linguagem do dono do neg\u00f3cio\n\u2705 Leads PJ qualificados, n\u00e3o curiosos olhando pre\u00e7o\n\u2705 Sem juridiqu\u00eas: direto ao problema do cliente\n\n\ud83d\udc49 An\u00e1lise gratuita da sua p\u00e1gina: https://fvs7.com.br/landing-pages/contadores/?utm_source=youtube&utm_medium=shorts&utm_campaign=marketing-contabil-leads-pj&utm_content=contadores\n\n#MarketingCont\u00e1bil #Contabilidade #LeadsPJ #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=2C9E55zu7jc&utm_content=contadores",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2C9E55zu7jc",
+    "uploaded_at": "2026-11-12T16:43:44.290979",
+    "scheduled_at": "2026-12-22T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "conversao-trafego-sem-lead": {
+    "video_id": "MTfBPp_Bv94",
+    "video_file": "/home/fvitorio/Videos/video-maker/conversao-trafego-sem-lead.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/conversao-trafego-sem-lead.txt",
+    "title": "Convers\u00e3o: Site Recebe Tr\u00e1fego e N\u00e3o Gera Lead",
+    "description": "Convers\u00e3o: 97% do tr\u00e1fego n\u00e3o vira lead. O problema \u00e9 o que acontece depois do clique.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/cro-otimizacao-conversao/?utm_source=youtube&utm_medium=shorts&utm_campaign=conversao-trafego-sem-lead&utm_content=marketing\n\n#MarketingDigital #marketing #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=MTfBPp_Bv94&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=MTfBPp_Bv94",
+    "uploaded_at": "2026-11-13T10:27:17.797089",
+    "scheduled_at": "2026-11-13T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private",
+    "comment_id": "Ugz21Ns2G-bW0GbXwHh4AaABAg",
+    "commented_at": "2026-11-13T15:08:49"
+  },
+  "landing-page-mobile-first": {
+    "video_id": "uVEOjuQRA0E",
+    "video_file": "/home/fvitorio/Videos/video-maker/landing-page-mobile-first.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/landing-page-mobile-first.txt",
+    "title": "Landing Page: 78% do Tr\u00e1fego \u00e9 Celular",
+    "description": "Landing page: 78% do tr\u00e1fego de an\u00fancios \u00e9 celular. A sua foi pensada para ele?\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/criar-landing-page/?utm_source=youtube&utm_medium=shorts&utm_campaign=landing-page-mobile-first&utm_content=landing_pages\n\n#MarketingDigital #landingpages #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=uVEOjuQRA0E&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uVEOjuQRA0E",
+    "uploaded_at": "2026-11-13T10:27:31.634437",
+    "scheduled_at": "2026-11-15T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "google-ads-estrutura-cpa": {
+    "video_id": "ufa2Ltv7kxg",
+    "video_file": "/home/fvitorio/Videos/video-maker/google-ads-estrutura-cpa.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/google-ads-estrutura-cpa.txt",
+    "title": "Google Ads: Estrutura que Reduz o CPA",
+    "description": "Google Ads: CPA 60% menor s\u00f3 mudando a estrutura da conta.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/consultoria-google-ads/?utm_source=youtube&utm_medium=shorts&utm_campaign=google-ads-estrutura-cpa&utm_content=marketing\n\n#MarketingDigital #marketing #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=ufa2Ltv7kxg&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ufa2Ltv7kxg",
+    "uploaded_at": "2026-11-13T10:27:39.420649",
+    "scheduled_at": "2026-11-16T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "imobiliaria-marketing-imovel": {
+    "video_id": "0gCo2uIZjCs",
+    "video_file": "/home/fvitorio/Videos/video-maker/imobiliaria-marketing-imovel.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/imobiliaria-marketing-imovel.txt",
+    "title": "Imobili\u00e1ria Marketing: Im\u00f3vel Vendido em Menos Dias",
+    "description": "Imobili\u00e1ria marketing: im\u00f3vel parado 90 dias no site n\u00e3o vende.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/landing-pages/imobiliaria/?utm_source=youtube&utm_medium=shorts&utm_campaign=imobiliaria-marketing-imovel&utm_content=imobiliarias\n\n#MarketingDigital #imobiliarias #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=0gCo2uIZjCs&utm_content=imobiliarias",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0gCo2uIZjCs",
+    "uploaded_at": "2026-11-13T10:27:52.421720",
+    "scheduled_at": "2026-11-18T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "fisioterapia-marketing-agenda": {
+    "video_id": "Mahul4V-DwY",
+    "video_file": "/home/fvitorio/Videos/video-maker/fisioterapia-marketing-agenda.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/fisioterapia-marketing-agenda.txt",
+    "title": "Fisioterapia Marketing: Agenda Lotada em 60 Dias",
+    "description": "Fisioterapia marketing: 60 dias para lotar a agenda com o an\u00fancio certo.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/landing-pages/fisioterapeutas/?utm_source=youtube&utm_medium=shorts&utm_campaign=fisioterapia-marketing-agenda&utm_content=fisioterapeutas\n\n#MarketingDigital #fisioterapeutas #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=Mahul4V-DwY&utm_content=fisioterapeutas",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Mahul4V-DwY",
+    "uploaded_at": "2026-11-13T10:28:05.288053",
+    "scheduled_at": "2026-11-19T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "psicologo-google-ads-pacientes": {
+    "video_id": "cUVby23ShPs",
+    "video_file": "/home/fvitorio/Videos/video-maker/psicologo-google-ads-pacientes.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/psicologo-google-ads-pacientes.txt",
+    "title": "Psic\u00f3logo Google Ads: Pacientes na Primeira Semana",
+    "description": "Psic\u00f3logo: primeiros pacientes em 7 dias com an\u00fancio de confian\u00e7a.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/landing-pages/psicologos/?utm_source=youtube&utm_medium=shorts&utm_campaign=psicologo-google-ads-pacientes&utm_content=psicologos\n\n#MarketingDigital #psicologos #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=cUVby23ShPs&utm_content=clinicas",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=cUVby23ShPs",
+    "uploaded_at": "2026-11-13T10:28:19.564060",
+    "scheduled_at": "2026-11-21T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "estetica-marketing-agenda": {
+    "video_id": "rNZCoY6KLw4",
+    "video_file": "/home/fvitorio/Videos/video-maker/estetica-marketing-agenda.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/estetica-marketing-agenda.txt",
+    "title": "Est\u00e9tica Marketing: Agenda Cheia de Procedimentos",
+    "description": "Est\u00e9tica marketing: agenda cheia de procedimentos em 90 dias.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/landing-pages/esteticistas/?utm_source=youtube&utm_medium=shorts&utm_campaign=estetica-marketing-agenda&utm_content=esteticistas\n\n#MarketingDigital #esteticistas #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=rNZCoY6KLw4&utm_content=clinicas",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=rNZCoY6KLw4",
+    "uploaded_at": "2026-11-13T10:28:27.752886",
+    "scheduled_at": "2026-11-22T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "rastreamento-conversao-lead": {
+    "video_id": "ZKxjH0HixyA",
+    "video_file": "/home/fvitorio/Videos/video-maker/rastreamento-conversao-lead.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/rastreamento-conversao-lead.txt",
+    "title": "Rastreamento Convers\u00e3o: de Onde Vem Cada Lead?",
+    "description": "Rastreamento de convers\u00e3o: sem ele, marketing digital \u00e9 adivinha\u00e7\u00e3o caro.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/stack-de-conversao/?utm_source=youtube&utm_medium=shorts&utm_campaign=rastreamento-conversao-lead&utm_content=tracking\n\n#MarketingDigital #tracking #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=ZKxjH0HixyA&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ZKxjH0HixyA",
+    "uploaded_at": "2026-11-13T10:28:41.012976",
+    "scheduled_at": "2026-11-24T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "google-ads-calculadora-roi": {
+    "video_id": "Tt4E9z6vmj8",
+    "video_file": "/home/fvitorio/Videos/video-maker/google-ads-calculadora-roi.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/google-ads-calculadora-roi.txt",
+    "title": "Google Ads: Calculadora de ROI Antes de Investir",
+    "description": "Google Ads: simule o ROI antes de investir 1 real.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/calculadora-roi-google-ads/?utm_source=youtube&utm_medium=shorts&utm_campaign=google-ads-calculadora-roi&utm_content=marketing\n\n#MarketingDigital #marketing #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=Tt4E9z6vmj8&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Tt4E9z6vmj8",
+    "uploaded_at": "2026-11-13T10:28:52.865218",
+    "scheduled_at": "2026-11-25T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "pagina-conversao-prova-social": {
+    "video_id": "FLQeca3HRvI",
+    "video_file": "/home/fvitorio/Videos/video-maker/pagina-conversao-prova-social.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/pagina-conversao-prova-social.txt",
+    "title": "P\u00e1gina de Convers\u00e3o: Prova Social que Fecha Venda",
+    "description": "P\u00e1gina de convers\u00e3o: 1 depoimento vale mais que 3 promessas.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/landing-pages/?utm_source=youtube&utm_medium=shorts&utm_campaign=pagina-conversao-prova-social&utm_content=landing_pages\n\n#MarketingDigital #landingpages #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=FLQeca3HRvI&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FLQeca3HRvI",
+    "uploaded_at": "2026-11-13T10:29:08.921388",
+    "scheduled_at": "2026-11-27T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "marketing-local-google-cidade": {
+    "video_id": "d8WGvtmsP2Q",
+    "video_file": "/home/fvitorio/Videos/video-maker/marketing-local-google-cidade.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/marketing-local-google-cidade.txt",
+    "title": "Marketing Local: Aparecer no Google da Sua Cidade",
+    "description": "Marketing local: 3 de cada 4 buscas locais geram visita a um neg\u00f3cio.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/google-ads-sao-paulo/?utm_source=youtube&utm_medium=shorts&utm_campaign=marketing-local-google-cidade&utm_content=negocios_locais\n\n#MarketingDigital #negocioslocais #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=d8WGvtmsP2Q&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=d8WGvtmsP2Q",
+    "uploaded_at": "2026-11-13T10:29:16.705710",
+    "scheduled_at": "2026-11-28T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "trafego-juridico-trabalhista": {
+    "video_id": "oFQ6L0PXToY",
+    "video_file": "/home/fvitorio/Videos/video-maker/trafego-juridico-trabalhista.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/trafego-juridico-trabalhista.txt",
+    "title": "Tr\u00e1fego Pago Jur\u00eddico: P\u00e1gina Trabalhista que Converte",
+    "description": "Tr\u00e1fego pago jur\u00eddico: R$ 20 por clique e nenhum cliente? P\u00e1gina gen\u00e9rica \u00e9 o problema.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/landing-pages/advogados/trabalhista/?utm_source=youtube&utm_medium=shorts&utm_campaign=trafego-juridico-trabalhista&utm_content=advogados\n\n#MarketingDigital #advogados #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=oFQ6L0PXToY&utm_content=advogados",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=oFQ6L0PXToY",
+    "uploaded_at": "2026-11-13T10:29:29.094973",
+    "scheduled_at": "2026-11-29T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "conversao-metodo-1-para-5": {
+    "video_id": "4wbjM14bfKw",
+    "video_file": "/home/fvitorio/Videos/video-maker/conversao-metodo-1-para-5.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/conversao-metodo-1-para-5.txt",
+    "title": "Convers\u00e3o: De 1% para 5% com M\u00e9todo",
+    "description": "Convers\u00e3o: 1% vira 5% sem gastar 1 real a mais. \u00c9 m\u00e9todo, n\u00e3o sorte.\n\n\u2705 M\u00e9todo da FVS7: an\u00fancio, p\u00e1gina e rastreamento conversando entre si\n\u2705 P\u00e1gina pronta em 5 dias \u00fateis, pensada para convers\u00e3o\n\u2705 Relat\u00f3rio mensal rastre\u00e1vel: voc\u00ea v\u00ea cada real e cada lead\n\n\ud83d\udc49 https://fvs7.com.br/metodo/?utm_source=youtube&utm_medium=shorts&utm_campaign=conversao-metodo-1-para-5&utm_content=marketing\n\n#MarketingDigital #marketing #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=4wbjM14bfKw&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=4wbjM14bfKw",
+    "uploaded_at": "2026-11-13T10:29:40.375300",
+    "scheduled_at": "2026-11-30T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_agendamento-clinica-dentista": {
+    "video_id": "8sqZ3TE_bVQ",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_agendamento-clinica-dentista.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_agendamento-clinica-dentista.txt",
+    "title": "Agendamento Online Cl\u00ednica: Dentista com Agenda Cheia em 30 Dias",
+    "description": "Agendamento online cl\u00ednica odontol\u00f3gica: p\u00e1gina por procedimento que transforma visita em consulta marcada.\n\n8 em 10 pacientes pesquisam o dentista no Google. P\u00e1gina gen\u00e9rica recebe a visita e nada acontece.\n\n\u2705 P\u00e1gina por procedimento: implante, clareamento e aparelho\n\u2705 Antes e depois, especialidade e localiza\u00e7\u00e3o\n\u2705 Bot\u00e3o de agendamento em um clique\n\n\ud83d\udcca P\u00e1gina pronta em 7 dias, a partir de R$ 3.497\n\n\ud83d\udc49 An\u00e1lise gratuita: https://fvs7.com.br/landing-pages/dentistas/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_agendamento-clinica-dentista&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#Odontologia #Dentista #AgendamentoOnline #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=8sqZ3TE_bVQ&utm_content=clinicas",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8sqZ3TE_bVQ",
+    "uploaded_at": "2026-11-13T14:56:58.929518",
+    "scheduled_at": "2026-12-23T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_captacao-clientes-advocacia-civil": {
+    "video_id": "2P2DzbTfB-U",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_captacao-clientes-advocacia-civil.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_captacao-clientes-advocacia-civil.txt",
+    "title": "Capta\u00e7\u00e3o de Clientes Advocacia: Casos C\u00edveis pela Internet",
+    "description": "Capta\u00e7\u00e3o de clientes advocacia c\u00edvel: p\u00e1gina por \u00e1rea de atua\u00e7\u00e3o que traz contato de caso real.\n\n7 em 10 escrit\u00f3rios c\u00edveis dependem s\u00f3 de indica\u00e7\u00e3o. O cliente pesquisa direito civil no Google antes de contratar.\n\n\u2705 P\u00e1gina para sua \u00e1rea c\u00edvel: causas, atua\u00e7\u00e3o e casos\n\u2705 Prova de experi\u00eancia e contato em um clique\n\u2705 An\u00fancio s\u00f3 para quem busca advogado civil na sua regi\u00e3o\n\n\ud83d\udcca Cada real investido vira contato de caso real\n\n\ud83d\udc49 An\u00e1lise gratuita: https://fvs7.com.br/landing-pages/advogados/civil/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_captacao-clientes-advocacia-civil&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#Advogado #MarketingJur\u00eddico #CasosC\u00edveis #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=2P2DzbTfB-U&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2P2DzbTfB-U",
+    "uploaded_at": "2026-11-13T14:57:06.612972",
+    "scheduled_at": "2026-12-24T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_contabilidade-marketing-clientes-google": {
+    "video_id": "93yN-kYXl-E",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_contabilidade-marketing-clientes-google.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_contabilidade-marketing-clientes-google.txt",
+    "title": "Contabilidade Marketing: Como Atrair Clientes pelo Google",
+    "description": "Contabilidade marketing que funciona \u00e9 p\u00e1gina que responde a busca: \u00e1rea de atua\u00e7\u00e3o, especialidade e contato.\n\n6 em 10 empresas buscam contador pelo Google. Sua contabilidade aparece nesse resultado?\n\n\u2705 Guia com o passo a passo da capta\u00e7\u00e3o pelo Google\n\u2705 O que o cliente PJ pesquisa antes de trocar de contador\n\u2705 Como aparecer antes do concorrente\n\n\ud83d\udcca Apare\u00e7a primeiro ou ceda o cliente\n\n\ud83d\udc49 Guia gratuito: https://fvs7.com.br/blog/como-contadores-atraem-clientes-pelo-google/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_contabilidade-marketing-clientes-google&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#Contador #Contabilidade #LeadsPJ #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=93yN-kYXl-E&utm_content=contadores",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=93yN-kYXl-E",
+    "uploaded_at": "2026-11-13T14:57:13.439751",
+    "scheduled_at": "2026-12-25T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_imobiliaria-google-ads-leads": {
+    "video_id": "SfsXNq994ic",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_imobiliaria-google-ads-leads.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_imobiliaria-google-ads-leads.txt",
+    "title": "Imobili\u00e1ria Google Ads: Leads Qualificados Sem Desperd\u00edcio",
+    "description": "Imobili\u00e1ria Google Ads com filtro de perfil: renda, regi\u00e3o e inten\u00e7\u00e3o de compra no formul\u00e1rio.\n\n5 em 10 leads de im\u00f3veis s\u00e3o curiosos sem verba. An\u00fancio sem filtro queima dinheiro em clique errado.\n\n\u2705 Como separar comprador de curioso\n\u2705 Campos que filtram lead qualificado\n\u2705 Corretor que filtra cedo negocia mais\n\n\ud83d\udcca Menos lead in\u00fatil, mais visita agendada\n\n\ud83d\udc49 Guia gratuito: https://fvs7.com.br/blog/marketing-imobiliario-leads-qualificados/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_imobiliaria-google-ads-leads&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#Imobili\u00e1ria #LeadsQualificados #MarketingImobili\u00e1rio #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=SfsXNq994ic&utm_content=imobiliarias",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=SfsXNq994ic",
+    "uploaded_at": "2026-11-13T14:57:34.386296",
+    "scheduled_at": "2026-12-26T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_trafego-pago-infoprodutor": {
+    "video_id": "5Y1bBOUq5Lg",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_trafego-pago-infoprodutor.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_trafego-pago-infoprodutor.txt",
+    "title": "Tr\u00e1fego Pago para Infoprodutor: Hotmart e Kiwify em 7 Dias",
+    "description": "Tr\u00e1fego pago para infoprodutor que vende: p\u00e1gina que vence obje\u00e7\u00e3o antes do checkout da Hotmart e Kiwify.\n\n9 em 10 infoprodutores pagam clique sem vender. Tr\u00e1fego sem p\u00e1gina de venda \u00e9 despesa, n\u00e3o investimento.\n\n\u2705 P\u00e1gina que vence obje\u00e7\u00e3o antes do checkout\n\u2705 Prova real, garantia clara e rastreamento de venda\n\u2705 Hotmart e Kiwify integradas\n\n\ud83d\udcca P\u00e1gina pronta em 7 dias, a partir de R$ 3.497\n\n\ud83d\udc49 An\u00e1lise gratuita: https://fvs7.com.br/landing-pages/infoprodutor/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_trafego-pago-infoprodutor&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#Infoprodutor #Hotmart #Kiwify #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=5Y1bBOUq5Lg&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=5Y1bBOUq5Lg",
+    "uploaded_at": "2026-11-13T14:57:41.321306",
+    "scheduled_at": "2026-12-27T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_pagina-conversao-5-erros": {
+    "video_id": "rHbz_IF30As",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_pagina-conversao-5-erros.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_pagina-conversao-5-erros.txt",
+    "title": "P\u00e1gina de Convers\u00e3o: 5 Erros que Destroem Suas Vendas",
+    "description": "P\u00e1gina de convers\u00e3o com 5 erros que derrubam vendas em sil\u00eancio: CTA gen\u00e9rico, formul\u00e1rio longo, p\u00e1gina lenta.\n\nFalta prova social e a proposta confunde o visitante. Cada erro custa venda no fim do funil.\n\n\u2705 Os 5 erros e a corre\u00e7\u00e3o de cada um\n\u2705 Corrigir um erro por vez j\u00e1 muda o m\u00eas\n\u2705 Checklist para auditar sua p\u00e1gina hoje\n\n\ud83d\udcca Checklist gratuito, sem cadastro\n\n\ud83d\udc49 Checklist: https://fvs7.com.br/blog/5-erros-que-destroem-a-convers%C3%A3o-de-landing-pages/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_pagina-conversao-5-erros&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#CRO #Convers\u00e3o #LandingPage #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=rHbz_IF30As&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=rHbz_IF30As",
+    "uploaded_at": "2026-11-13T14:57:48.442383",
+    "scheduled_at": "2026-12-28T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_taxa-conversao-benchmark": {
+    "video_id": "3x9NWXQWdyA",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_taxa-conversao-benchmark.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_taxa-conversao-benchmark.txt",
+    "title": "Taxa de Convers\u00e3o por Segmento: Compare com o Mercado",
+    "description": "Taxa de convers\u00e3o por segmento: cl\u00ednicas, advogados e contadores t\u00eam m\u00e9dias diferentes do que voc\u00ea imagina.\n\n2,5% \u00e9 a m\u00e9dia de convers\u00e3o no mercado. Sua p\u00e1gina converte acima ou abaixo disso?\n\n\u2705 Tabela completa por segmento\n\u2705 P\u00e1gina abaixo da m\u00e9dia = dinheiro perdido\n\u2705 Como superar o benchmark do seu setor\n\n\ud83d\udcca Compara\u00e7\u00e3o com o segmento certo muda a leitura\n\n\ud83d\udc49 Benchmark: https://fvs7.com.br/blog/benchmark-taxa-conversao-por-segmento/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_taxa-conversao-benchmark&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#CRO #TaxaDeConvers\u00e3o #Benchmark #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=3x9NWXQWdyA&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3x9NWXQWdyA",
+    "uploaded_at": "2026-11-13T14:57:58.830647",
+    "scheduled_at": "2026-12-29T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_landing-page-custo-retorno": {
+    "video_id": "gEG35VycMUQ",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_landing-page-custo-retorno.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_landing-page-custo-retorno.txt",
+    "title": "Landing Page: Quanto Custa e Quanto Deve Retornar em 2026",
+    "description": "Landing page: quanto custa em 2026 e por que o c\u00e1lculo certo \u00e9 retorno por lead, n\u00e3o o pre\u00e7o da p\u00e1gina.\n\n1 landing page custa menos que 3 meses de an\u00fancio errado. O problema \u00e9 calcular custo sem retorno.\n\n\u2705 C\u00e1lculo completo de custo e retorno\n\u2705 Exemplos reais de 2026\n\u2705 P\u00e1gina de R$ 3.497 x p\u00e1gina barata: o comparativo\n\n\ud83d\udcca Guia gratuito, sem cadastro\n\n\ud83d\udc49 Guia: https://fvs7.com.br/quanto-custa-landing-page/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_landing-page-custo-retorno&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#LandingPage #Custo #MarketingDigital #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=gEG35VycMUQ&utm_content=landing_pages",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=gEG35VycMUQ",
+    "uploaded_at": "2026-11-13T14:58:04.898928",
+    "scheduled_at": "2026-12-30T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "v_google-meu-negocio-local": {
+    "video_id": "zwulPzF77ww",
+    "video_file": "/home/fvitorio/Videos/video-maker/v_google-meu-negocio-local.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/v_google-meu-negocio-local.txt",
+    "title": "Google Meu Neg\u00f3cio: Cliente Local Encontra Voc\u00ea Primeiro",
+    "description": "Google Meu Neg\u00f3cio e p\u00e1gina de convers\u00e3o juntos: o cliente da sua rua encontra voc\u00ea primeiro.\n\n7 em 10 clientes locais buscam o neg\u00f3cio no Google. Perfil incompleto e p\u00e1gina lenta afastam quem est\u00e1 do lado.\n\n\u2705 Ficha completa e fotos reais\n\u2705 WhatsApp em um clique\n\u2705 Google Meu Neg\u00f3cio + p\u00e1gina de convers\u00e3o\n\n\ud83d\udcca An\u00e1lise gratuita do seu perfil local\n\n\ud83d\udc49 An\u00e1lise: https://fvs7.com.br/landing-pages/negocios-locais/?utm_source=youtube&utm_medium=shorts&utm_campaign=v_google-meu-negocio-local&utm_content=marketing\n\n\ud83d\udcde Fale conosco: https://fvs7.com.br/atendimento/\n\n#Neg\u00f3cioLocal #GoogleMeuNeg\u00f3cio #ClientesDaRua #FVS7 #Shorts\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=zwulPzF77ww&utm_content=marketing",
+    "hashtags": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zwulPzF77ww",
+    "uploaded_at": "2026-11-13T14:58:11.326719",
+    "scheduled_at": "2026-12-31T18:00:00",
+    "published_at": null,
+    "status": "scheduled",
+    "privacy_status": "private"
+  },
+  "reup_esteticistas_agenda_lotada": {
+    "video_id": "HR6OfDepeRo",
+    "video_file": "/home/fvitorio/Videos/video-maker/reup_esteticistas_agenda_lotada.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/reup_esteticistas_agenda_lotada.txt",
+    "title": "Esteticistas: 50 Agendamentos com Google Ads",
+    "description": "Esteticistas: 50 Agendamentos com Google Ads\nEsteticistas: como lotar a agenda com an\u00fancios no Google Ads e p\u00e1ginas de convers\u00e3o por procedimento.\nMarketing digital para est\u00e9tica: capta\u00e7\u00e3o de clientes com landing page e tr\u00e1fego pago.\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=HR6OfDepeRo&utm_content=clinicas\n#GoogleAds #Est\u00e9tica #Agendamento #FVS7 #Shorts",
+    "hashtags": "#GoogleAds #Est\u00e9tica #Agendamento #FVS7 #Shorts",
+    "youtube_url": "https://www.youtube.com/watch?v=HR6OfDepeRo",
+    "uploaded_at": "2026-12-16T13:23:32.457104",
+    "scheduled_at": null,
+    "published_at": "2026-12-16T13:24:50.467610",
+    "status": "published",
+    "privacy_status": "public",
+    "comment_id": "UgzHDtsveuxyAoR1wKx4AaABAg",
+    "commented_at": "2026-12-16T13:24:51"
+  },
+  "reup_estetica_pagina_procedimento": {
+    "video_id": "kekOOpBqAMo",
+    "video_file": "/home/fvitorio/Videos/video-maker/reup_estetica_pagina_procedimento.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/reup_estetica_pagina_procedimento.txt",
+    "title": "Est\u00e9tica: P\u00e1gina por Procedimento Vende Mais",
+    "description": "Est\u00e9tica: P\u00e1gina por Procedimento Vende Mais\nEst\u00e9tica: cada procedimento com sua pr\u00f3pria p\u00e1gina converte mais do que uma p\u00e1gina s\u00f3.\nLanding page por procedimento: taxa de convers\u00e3o maior e mais agendamentos no Google Ads.\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=kekOOpBqAMo&utm_content=clinicas\n#LandingPage #Est\u00e9tica #Convers\u00e3o #FVS7 #Shorts",
+    "hashtags": "#LandingPage #Est\u00e9tica #Convers\u00e3o #FVS7 #Shorts",
+    "youtube_url": "https://www.youtube.com/watch?v=kekOOpBqAMo",
+    "uploaded_at": "2026-12-16T13:23:44.422891",
+    "scheduled_at": null,
+    "published_at": "2026-12-16T13:24:54.141607",
+    "status": "published",
+    "privacy_status": "public",
+    "comment_id": "UgweuwRgpm1njMnTKW54AaABAg",
+    "commented_at": "2026-12-16T13:24:54"
+  },
+  "reup_esteticistas_vagas_perdidas": {
+    "video_id": "KHDiFn2YT1w",
+    "video_file": "/home/fvitorio/Videos/video-maker/reup_esteticistas_vagas_perdidas.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/reup_esteticistas_vagas_perdidas.txt",
+    "title": "Esteticistas: 40% das Vagas Perdidas sem P\u00e1gina",
+    "description": "Esteticistas: 40% das Vagas Perdidas sem P\u00e1gina\nEsteticistas: at\u00e9 40% das vagas da agenda se perdem quando n\u00e3o existe p\u00e1gina de convers\u00e3o.\nTr\u00e1fego pago sem landing page queima or\u00e7amento. Marketing digital para est\u00e9tica precisa de p\u00e1gina.\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=KHDiFn2YT1w&utm_content=esteticistas\n#GoogleAds #Est\u00e9tica #MarketingDigital #FVS7 #Shorts",
+    "hashtags": "#GoogleAds #Est\u00e9tica #MarketingDigital #FVS7 #Shorts",
+    "youtube_url": "https://www.youtube.com/watch?v=KHDiFn2YT1w",
+    "uploaded_at": "2026-12-16T13:23:54.589930",
+    "scheduled_at": null,
+    "published_at": "2026-12-16T13:24:57.132963",
+    "status": "published",
+    "privacy_status": "public",
+    "comment_id": "Ugza5eebSWKELjDvpb54AaABAg",
+    "commented_at": "2026-12-16T13:24:57"
+  },
+  "reup_clinicas_50_agendamentos": {
+    "video_id": "PUex-z_ZWQo",
+    "video_file": "/home/fvitorio/Videos/video-maker/reup_clinicas_50_agendamentos.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/reup_clinicas_50_agendamentos.txt",
+    "title": "Cl\u00ednicas: 50 Agendamentos/M\u00eas com Google Ads",
+    "description": "Cl\u00ednicas: 50 Agendamentos/M\u00eas com Google Ads\nCl\u00ednicas: m\u00e9todo para 50 agendamentos por m\u00eas com Google Ads e landing page de convers\u00e3o.\nMarketing m\u00e9dico: tr\u00e1fego pago, agendamento online e capta\u00e7\u00e3o de pacientes.\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=PUex-z_ZWQo&utm_content=clinicas\n#GoogleAds #Cl\u00ednica #Agendamento #FVS7 #Shorts",
+    "hashtags": "#GoogleAds #Cl\u00ednica #Agendamento #FVS7 #Shorts",
+    "youtube_url": "https://www.youtube.com/watch?v=PUex-z_ZWQo",
+    "uploaded_at": "2026-12-16T13:24:14.530326",
+    "scheduled_at": null,
+    "published_at": "2026-12-16T13:25:00.720818",
+    "status": "published",
+    "privacy_status": "public",
+    "comment_id": "UgwPgEwof10BrozY9FN4AaABAg",
+    "commented_at": "2026-12-16T13:25:01"
+  },
+  "reup_estetica_50_procedimentos": {
+    "video_id": "EqK-xJbkMbk",
+    "video_file": "/home/fvitorio/Videos/video-maker/reup_estetica_50_procedimentos.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/reup_estetica_50_procedimentos.txt",
+    "title": "Est\u00e9tica: 50 Procedimentos e Agenda Lotada",
+    "description": "Est\u00e9tica: 50 Procedimentos e Agenda Lotada\nEst\u00e9tica: 50 agendamentos de procedimentos por m\u00eas com an\u00fancios no Google Ads.\nMarketing digital para esteticistas: landing page, convers\u00e3o e tr\u00e1fego pago.\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=EqK-xJbkMbk&utm_content=clinicas\n#GoogleAds #Est\u00e9tica #Tr\u00e1fegoPago #FVS7 #Shorts",
+    "hashtags": "#GoogleAds #Est\u00e9tica #Tr\u00e1fegoPago #FVS7 #Shorts",
+    "youtube_url": "https://www.youtube.com/watch?v=EqK-xJbkMbk",
+    "uploaded_at": "2026-12-16T13:24:25.598470",
+    "scheduled_at": null,
+    "published_at": "2026-12-16T13:25:04.641215",
+    "status": "published",
+    "privacy_status": "public",
+    "comment_id": "UgzbljtYs5EEVfE4yA14AaABAg",
+    "commented_at": "2026-12-16T13:25:05"
+  },
+  "reup_marketing_juridico_trabalhista": {
+    "video_id": "X4A9Vt7woYg",
+    "video_file": "/home/fvitorio/Videos/video-maker/reup_marketing_juridico_trabalhista.mp4",
+    "metadata_file": "/home/fvitorio/Videos/video-maker/reup_marketing_juridico_trabalhista.txt",
+    "title": "Marketing Jur\u00eddico: P\u00e1gina que Capta Clientes",
+    "description": "Marketing Jur\u00eddico: P\u00e1gina que Capta Clientes\nMarketing jur\u00eddico: p\u00e1gina de capta\u00e7\u00e3o para casos trabalhistas que transforma cliques em clientes.\nAdvogados: tr\u00e1fego pago com Google Ads e landing page para advogados trabalhistas.\n\n\ud83d\udc49 Diagn\u00f3stico Gr\u00e1tis: https://fvs7.com.br/diagnostico-gratuito?utm_source=youtube&utm_medium=shorts&utm_campaign=X4A9Vt7woYg&utm_content=advogados\n#MarketingJur\u00eddico #GoogleAds #Advogados #FVS7 #Shorts",
+    "hashtags": "#MarketingJur\u00eddico #GoogleAds #Advogados #FVS7 #Shorts",
+    "youtube_url": "https://www.youtube.com/watch?v=X4A9Vt7woYg",
+    "uploaded_at": "2026-12-16T13:24:34.191531",
+    "scheduled_at": null,
+    "published_at": "2026-12-16T13:25:09.164770",
+    "status": "published",
+    "privacy_status": "public",
+    "comment_id": "Ugx9hIhlAVQbiyGWsxB4AaABAg",
+    "commented_at": "2026-12-16T13:25:10"
   }
 }
